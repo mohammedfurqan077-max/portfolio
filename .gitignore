@@ -1,0 +1,16 @@
+# Ignore Word documents
+*.docx
+*.doc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore backup files
+*.bak
+*~
